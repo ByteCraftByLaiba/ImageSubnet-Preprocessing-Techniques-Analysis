@@ -1,0 +1,30 @@
+# Deep Learning Assignment 2 - Image Preprocessing
+# Requirements for Tiny ImageNet Dataset Analysis
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Data Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Jupyter Support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# HTTP Requests for Dataset Download
+requests>=2.25.0
+
+# Progress Tracking
+tqdm>=4.62.0
+
+# Utilities
+pathlib2>=2.3.0
